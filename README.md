@@ -6,7 +6,7 @@ A Mac app for your visual archive. Private beta.
 
 ## Download
 
-[Download thro 0.0.1](https://github.com/amirhouieh/thro-releases/releases/download/v0.0.1/thro-0.0.1.dmg)
+[Download thro 0.0.2](https://github.com/amirhouieh/thro-releases/releases/download/v0.0.2/thro-0.0.2.dmg)
 
 ## Install
 
