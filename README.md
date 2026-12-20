@@ -2,11 +2,13 @@
 
 A Mac app for your visual archive. Private beta.
 
-**Needs:** a Mac with Apple silicon (M1 or newer) and macOS 15 or later.
+**Needs:** a Mac with Apple silicon (M1 or newer) and macOS 26 (Tahoe) or later.
 
 ## Download
 
-[Download thro 0.0.2](https://github.com/amirhouieh/thro-releases/releases/download/v0.0.2/thro-0.0.2.dmg)
+[Download thro 0.1.0](https://github.com/amirhouieh/thro-releases/releases/download/v0.1.0/thro-0.1.0-arm64.zip)
+
+From 0.1.0 on, thro updates itself: choose **Check for Updates…** in the **thro** menu, or let it check on its own.
 
 ## Install
 
@@ -23,4 +25,4 @@ You only need to do this once.
 
 When thro asks for a code, use the one you were sent.
 
-This beta works until 10 January 2027. It's early, so expect bugs. Please tell me when you hit one.
+It's early, so expect bugs. Please tell me when you hit one.
