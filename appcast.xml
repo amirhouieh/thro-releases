@@ -4,11 +4,11 @@
     <title>thro</title>
     <item>
       <title>thro 0.1.0</title>
-      <pubDate>Sun, 20 Dec 2026 23:31:36 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 23:58:07 +0000</pubDate>
       <sparkle:version>0.1.0</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/amirhouieh/thro-releases/releases/download/v0.1.0/thro-0.1.0-arm64.zip" sparkle:edSignature="WCYdJm85buxy7EZRg0kGCK7ptltTa8RsjmWkmrmfYhg/tKGsAGx8S7d+faNLpR7BG0wXZyZ5uIyB/uORqGIABw==" length="24290260" type="application/octet-stream"/>
+      <enclosure url="https://github.com/amirhouieh/thro-releases/releases/download/v0.1.0/thro-0.1.0-arm64.zip" sparkle:edSignature="8Eky2UWAN1zHvbsrOrlb+mPG5ztZymUNY7vRhqy/wMpZP85YFdNX3zsQ7uTW/mx+h8gQ1Cx0aiWTRoAw3R2PCQ==" length="24290932" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
