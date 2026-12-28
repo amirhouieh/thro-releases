@@ -6,7 +6,7 @@ A Mac app for your visual archive. Private beta.
 
 ## Download
 
-[Download thro 0.1.0](https://github.com/amirhouieh/thro-releases/releases/download/v0.1.0/thro-0.1.0-arm64.zip)
+[Download thro 0.1.1](https://github.com/amirhouieh/thro-releases/releases/download/v0.1.1/thro-0.1.1-arm64.zip)
 
 From 0.1.0 on, thro updates itself: choose **Check for Updates…** in the **thro** menu, or let it check on its own.
 

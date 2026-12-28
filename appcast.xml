@@ -10,5 +10,13 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/amirhouieh/thro-releases/releases/download/v0.1.0/thro-0.1.0-arm64.zip" sparkle:edSignature="qGcOAyDioiTz9tjGZTsXs9o5twx0gRUmvwvAMtjZa/hgc5XTqP5Vf0YVx05RJYkb+1LRXFtgueUP+LMXAXr+DQ==" length="24310775" type="application/octet-stream"/>
     </item>
+    <item>
+      <title>thro 0.1.1</title>
+      <pubDate>Mon, 28 Dec 2026 22:41:36 +0000</pubDate>
+      <sparkle:version>0.1.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/amirhouieh/thro-releases/releases/download/v0.1.1/thro-0.1.1-arm64.zip" sparkle:edSignature="4hfw6ZIpyignNXbfy7sbfdun0qiEHQ3zXiUFTewEPgS4AX2KFEu6Y4nbM/0a88SkinvJE3u+/bfl2wKFLQ+tDg==" length="24987408" type="application/octet-stream"/>
+    </item>
   </channel>
 </rss>
