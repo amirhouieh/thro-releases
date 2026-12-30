@@ -6,20 +6,14 @@ A Mac app for your visual archive. Private beta.
 
 ## Download
 
-[Download thro 0.1.1](https://github.com/amirhouieh/thro-releases/releases/download/v0.1.1/thro-0.1.1-arm64.zip)
+[Download thro 0.1.2](https://github.com/amirhouieh/thro-releases/releases/download/v0.1.2/thro-0.1.2-arm64.zip)
 
 From 0.1.0 on, thro updates itself: choose **Check for Updates…** in the **thro** menu, or let it check on its own.
 
 ## Install
 
-thro isn't registered with Apple yet, so the first time you open it there's one extra step.
-
 1. Open the downloaded file and drag **thro** into **Applications**.
-2. Open thro. Your Mac says it can't open it. Click **Done**.
-3. Go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to thro.
-4. Enter your Mac password, then click **Open**.
-
-You only need to do this once.
+2. Open thro. The first time, your Mac asks if you're sure you want to open an app from the internet. Click **Open**.
 
 ## Your code
 
